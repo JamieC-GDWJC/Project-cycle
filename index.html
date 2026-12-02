@@ -7,10 +7,10 @@
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
-  <body style="background-color:orangered;">
+  <body style="background-color:lightgreen;">
     <div id="unity-container" style="position: absolute; width: 100%; height: 100%" class="unity-desktop">
       <div id="unity-fullscreen-container">
-        <canvas id="unity-canvas" width={{{ WIDTH }}} height={{{ HEIGHT }}} style="width: 100%; height: 100%" tabindex="-1"></canvas>
+        <canvas id="unity-canvas" width={{{ WIDTH }}} height={{{ HEIGHT }}} style="width: 100%; height: 100%" tabindex="1"></canvas>
         <div id="unity-loading-container">
           <div id="unity-loading-bar">
             <div id="unity-logo"></div>
@@ -110,8 +110,8 @@
 
       } else {
         // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
-        fullscreenContainer.style.width = "960";
-        fullscreenContainer.style.height ="600";
+        fullscreenContainer.style.width = "100%";
+        fullscreenContainer.style.height ="100%";
       }
 
 
