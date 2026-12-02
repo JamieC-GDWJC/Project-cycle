@@ -1,12 +1,5 @@
 <!DOCTYPE html>
 <html lang="en-us">
-  <style type="text/css" media=screen>
-     body
-     {
-        margin: 0px;
-        padding: 0px;
-     }
-  </style>
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
@@ -17,7 +10,7 @@
   <body>
     <div id="unity-container" class="unity-desktop">
       <div id="unity-fullscreen-container">
-        <canvas id="unity-canvas" width=100% height=100% tabindex="-1"></canvas>
+        <canvas id="unity-canvas" width="960" height="600" tabindex="-1"></canvas>
         <div id="unity-loading-container">
           <div id="unity-loading-bar">
             <div id="unity-logo"></div>
@@ -28,11 +21,6 @@
         </div>
       </div>
       <div id="unity-warning"> </div>
-      <div id="unity-footer">
-        <div id="unity-logo-title-footer"></div>
-        <div id="unity-fullscreen-button"></div>
-        <div id="unity-build-title">ProjectCycle03</div>
-      </div>
     </div>
     <script>
       let canvas = document.querySelector("#unity-canvas");
@@ -122,8 +110,8 @@
 
       } else {
         // Desktop style: Render the game canvas container in a window that can be maximized to fullscreen:
-        fullscreenContainer.style.width = "960px";
-        fullscreenContainer.style.height = "600px";
+        fullscreenContainer.style.width = "100%";
+        fullscreenContainer.style.height ="100%";
       }
 
 
