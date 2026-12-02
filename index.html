@@ -105,7 +105,7 @@
 
         // To lower canvas resolution on mobile devices to gain some
         // performance, uncomment the following line:
-        // config.devicePixelRatio = 1;
+        config.devicePixelRatio = 2;
 
 
       } else {
@@ -129,9 +129,6 @@
             loadingContainer.style.display = "none";
           }
         }).then((unityInstance) => {
-                document.querySelector("#unity-fullscreen-button").onclick = () => {
-                  unityInstance.SetFullscreen(1);
-                };
 
               }).catch((message) => {
                 alert(message);
