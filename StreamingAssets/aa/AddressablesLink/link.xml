@@ -1,0 +1,239 @@
+<linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AnimateRoad" preserve="all" />
+    <type fullname="CyclingGameController" preserve="all" />
+    <type fullname="GameManager" preserve="all" />
+    <type fullname="HardcodedGameplay" preserve="all" />
+    <type fullname="InitialQuestionsController" preserve="all" />
+    <type fullname="RoadSignController" preserve="all" />
+    <type fullname="StatScreenController" preserve="all" />
+    <type fullname="InitialQuestionsController/QuestionAndAnswer" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="PurrNet.Lobby, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="PurrNet.Lobby.ChatEntry" preserve="all" />
+    <type fullname="PurrNet.Lobby.CloseParentAndPassthrough" preserve="all" />
+    <type fullname="PurrNet.Lobby.ContextCategoryEntry" preserve="all" />
+    <type fullname="PurrNet.Lobby.ContextMenuEntry" preserve="all" />
+    <type fullname="PurrNet.Lobby.ContextMenuView" preserve="all" />
+    <type fullname="PurrNet.Lobby.CreateLobbyView" preserve="all" />
+    <type fullname="PurrNet.Lobby.DeviceLogin" preserve="all" />
+    <type fullname="PurrNet.Lobby.FullScreenLoadingView" preserve="all" />
+    <type fullname="PurrNet.Lobby.GameOrchestrator" preserve="all" />
+    <type fullname="PurrNet.Lobby.GameOverBroadcaster" preserve="all" />
+    <type fullname="PurrNet.Lobby.GetPrefferedHeightFromScrollView" preserve="all" />
+    <type fullname="PurrNet.Lobby.JoinWithCodeView" preserve="all" />
+    <type fullname="PurrNet.Lobby.LoadingView" preserve="all" />
+    <type fullname="PurrNet.Lobby.LobbyAuthenticator" preserve="all" />
+    <type fullname="PurrNet.Lobby.LobbyBrowserView" preserve="all" />
+    <type fullname="PurrNet.Lobby.LobbyChat" preserve="all" />
+    <type fullname="PurrNet.Lobby.LobbyInfoEntry" preserve="all" />
+    <type fullname="PurrNet.Lobby.LobbyManager" preserve="all" />
+    <type fullname="PurrNet.Lobby.LobbyPlayerSpawner" preserve="all" />
+    <type fullname="PurrNet.Lobby.LobbyView" preserve="all" />
+    <type fullname="PurrNet.Lobby.MainMenuView" preserve="all" />
+    <type fullname="PurrNet.Lobby.MatchmakingView" preserve="all" />
+    <type fullname="PurrNet.Lobby.OpenURL" preserve="all" />
+    <type fullname="PurrNet.Lobby.PauseMenuView" preserve="all" />
+    <type fullname="PurrNet.Lobby.PlayerEntry" preserve="all" />
+    <type fullname="PurrNet.Lobby.PlaySoundOnSliderChanged" preserve="all" />
+    <type fullname="PurrNet.Lobby.PopWindowWithBackButton" preserve="all" />
+    <type fullname="PurrNet.Lobby.PurrLobbyPlayer" preserve="all" />
+    <type fullname="PurrNet.Lobby.PushPauseMenu" preserve="all" />
+    <type fullname="PurrNet.Lobby.SelectedOutline" preserve="all" />
+    <type fullname="PurrNet.Lobby.ToastEntry" preserve="all" />
+    <type fullname="PurrNet.Lobby.Toaster" preserve="all" />
+    <type fullname="PurrNet.Lobby.WaitConnectionLoadingView" preserve="all" />
+  </assembly>
+  <assembly fullname="PurrNet.Lobby.PurrNet, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="PurrNet.Lobby.PurrNet.PurrNetLobbyProvider" preserve="all" />
+    <type fullname="PurrNet.Lobby.PurrNet.PurrNetSessionProvider" preserve="all" />
+    <type fullname="PurrNet.Lobby.PurrNet.PurrPasswordLogin" preserve="all" />
+    <type fullname="PurrNet.Lobby.PurrNet.PurrTransportGameAllocator" preserve="all" />
+    <type fullname="PurrNet.Lobby.PurrNet.PurrTransportLobbyConnection" preserve="all" />
+  </assembly>
+  <assembly fullname="PurrNet.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="PurrNet.AlwaysVisibleRule" preserve="all" />
+    <type fullname="PurrNet.NetworkAssets" preserve="all" />
+    <type fullname="PurrNet.NetworkManager" preserve="all" />
+    <type fullname="PurrNet.NetworkPrefabs" preserve="all" />
+    <type fullname="PurrNet.NetworkRules" preserve="all" />
+    <type fullname="PurrNet.NetworkVisibilityRuleSet" preserve="all" />
+    <type fullname="PurrNet.PurrSceneInfo" preserve="all" />
+    <type fullname="PurrNet.Transports.PurrTransport" preserve="all" />
+    <type fullname="PurrNet.Transports.UDPTransport" preserve="all" />
+    <type fullname="PurrNet.AddressableRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.HostMigrationRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.MiscRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.NetworkIdentityRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.NetworkPrefabs/UserPrefabData" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.NetworkSceneRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.NetworkTransformRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.OwnershipRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.RpcRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.SpawnRules" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.Transports.NetworkSimulation" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.VisibilityRules" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="PurrUI.HeroUI.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="PurrNet.UI.HeroUI.ClickSounds" preserve="all" />
+    <type fullname="PurrNet.UI.HeroUI.LoadingOverlay" preserve="all" />
+    <type fullname="PurrNet.UI.HeroUI.LoadingRotate" preserve="all" />
+  </assembly>
+  <assembly fullname="PurrUI.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="PurrNet.UI.AudioSessionPreset" preserve="all" />
+    <type fullname="PurrNet.UI.ButtonElement" preserve="all" />
+    <type fullname="PurrNet.UI.CloseParentView" preserve="all" />
+    <type fullname="PurrNet.UI.ColoredGraphic" preserve="all" />
+    <type fullname="PurrNet.UI.ColorPalette" preserve="all" />
+    <type fullname="PurrNet.UI.GraphicOpacity" preserve="all" />
+    <type fullname="PurrNet.UI.MaterialIconProcessor" preserve="all" />
+    <type fullname="PurrNet.UI.RectangleGraphic" preserve="all" />
+    <type fullname="PurrNet.UI.SelectedOutlineInputField" preserve="all" />
+    <type fullname="PurrNet.UI.ThemedGraphicTone" preserve="all" />
+    <type fullname="PurrNet.UI.ThemedInputFieldMandatory" preserve="all" />
+    <type fullname="PurrNet.UI.ThemedInputOutline" preserve="all" />
+    <type fullname="PurrNet.UI.ThemedToggle" preserve="all" />
+    <type fullname="PurrNet.UI.ToggleElement" preserve="all" />
+    <type fullname="PurrNet.UI.ViewCollection" preserve="all" />
+    <type fullname="PurrNet.UI.ViewStack" preserve="all" />
+    <type fullname="PurrNet.UI.ColorInfo" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.UI.ColorTone" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.UI.CornerRoundness" preserve="nothing" serialized="true" />
+    <type fullname="PurrNet.UI.ThemeStyles" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.Cinemachine, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="Unity.Cinemachine.CinemachineBrain" preserve="all" />
+    <type fullname="Unity.Cinemachine.CinemachineBlendDefinition" preserve="nothing" serialized="true" />
+    <type fullname="Unity.Cinemachine.CinemachineBrain/LensModeOverrideSettings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.InputSystem, Version=1.20.1.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.InputSystem.InputActionAsset" preserve="all" />
+    <type fullname="UnityEngine.InputSystem.InputActionReference" preserve="all" />
+    <type fullname="UnityEngine.InputSystem.UI.InputSystemUIInputModule" preserve="all" />
+    <type fullname="UnityEngine.InputSystem.InputAction" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.InputSystem.InputActionMap" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.InputSystem.InputBinding" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.InputSystem.InputControlScheme" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.InputSystem.InputControlScheme/DeviceRequirement" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalCameraData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.UniversalAdditionalLightData" preserve="all" />
+    <type fullname="UnityEngine.Rendering.Universal.TemporalAA/Settings" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="Unity.TextMeshPro, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="TMPro.TextMeshProUGUI" preserve="all" />
+    <type fullname="TMPro.TMP_FontAsset" preserve="all" />
+    <type fullname="TMPro.TMP_InputField" preserve="all" />
+    <type fullname="TMPro.FaceInfo_Legacy" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.FontAssetCreationSettings" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.KerningTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_Character" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontFeatureTable" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_FontWeightPair" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/OnChangeEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/SelectionEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/SubmitEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/TextSelectionEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.TMP_InputField/TouchScreenKeyboardEvent" preserve="nothing" serialized="true" />
+    <type fullname="TMPro.VertexGradient" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+    <type fullname="UnityEngine.Animator" preserve="all" />
+    <type fullname="UnityEngine.RuntimeAnimatorController" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AudioClip" preserve="all" />
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.Cubemap" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.LightProbes" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.Color" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Color32" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.LayerMask" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Rect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RenderingLayerMask" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector2Int" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Vector4" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+    <type fullname="UnityEngine.Rigidbody" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Outline" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasGroup" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextCoreFontEngineModule">
+    <type fullname="UnityEngine.TextCore.FaceInfo" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.Glyph" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphMetrics" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.GlyphRect" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphPairAdjustmentRecord" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.TextCore.LowLevel.GlyphValueRecord" preserve="nothing" serialized="true" />
+  </assembly>
+</linker>
